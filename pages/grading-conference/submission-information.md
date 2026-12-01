@@ -110,6 +110,24 @@ Session where the proposer hosts several panelists in an interactive question an
 </tr>
 </table>
 
+#### Description of Session Format
+
+<br/>
+
+Poster
+: The poster session mirrors a traditional poster session: all posters are presented at once with each presenter having their own Zoom Breakout Room. Attendees move between posters at their own pace.
+
+Talks
+: Traditional short presentation (15-20 minutes with additional time (~5 minutes) for questions) about the presenter’s classroom practice, research, or instructor development efforts.
+
+Workshops
+: Interactive sessions providing attendees an opportunity to learn about a topic in depth and find ways to apply the knowledge to their own settings. Abstracts should describe the target audience, including any prior experience/knowledge needed, the learning outcomes, and what participants will do during the workshop. Highlight interactive components (e.g., group work, interactive exercises). These sessions will run as a zoom meeting with breakout room capability.
+
+Panel Discussion 
+: This should be of broad interest to the alternative grading community. Proposer will host the session, develop initial Q&A questions for the panel and will secure an additional 3-6 panelists. Abstracts should describe the theme or objective, as well as the relevance and individuals served. Separately from the abstract, during the submission you will need to list potential panelists (names and affiliations), as well as sample potential questions.
+
+
+
 #### Description of Session Types
 
 <br/>
@@ -129,21 +147,7 @@ Research
 Instructor Development
 : These presentations can include descriptions of training programs, best practices, theoretical models, and exploratory work that brings forward or synthesizes a new idea relevant to instructors or the educational development profession and/or practice. Abstracts should describe the practice or program, lessons learned, implementation, recommendations, and any results or outcomes.
 
-#### Description of Session Format
 
-<br/>
-
-Panel Discussion 
-: This should be of broad interest to the alternative grading community. Proposer will host the session, develop initial Q&A questions for the panel and will secure an additional 3-6 panelists. Abstracts should describe the theme or objective, as well as the relevance and individuals served. Separately from the abstract, during the submission you will need to list potential panelists (names and affiliations), as well as sample potential questions.
-
-Workshops
-: Interactive sessions providing attendees an opportunity to learn about a topic in depth and find ways to apply the knowledge to their own settings. Abstracts should describe the target audience, including any prior experience/knowledge needed, the learning outcomes, and what participants will do during the workshop. Highlight interactive components (e.g., group work, interactive exercises). These sessions will run as a zoom meeting with breakout room capability.
-
-Talks
-: Traditional short presentation (15-20 minutes with additional time (~5 minutes) for questions) about the presenter’s classroom practice, research, or instructor development efforts.
-
-Poster
-: The poster session mirrors a traditional poster session: all posters are presented at once with each presenter having their own Zoom Breakout Room. Attendees move between posters at their own pace.
 
 
 ### Evaluation Criteria
