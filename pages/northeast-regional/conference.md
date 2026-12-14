@@ -30,7 +30,7 @@ The Northeast Regional Grading Symposium will be  held May 21--22, 2027 on the c
 
 Symposium registration includes free registration to the [2027 Grading Conference](/grading-conference/)!
 
-{% include alert info="Call for Proposals is coming soon!" %}
+{% include alert info="[Call for Proposals](https://forms.gle/PUCJuev5KFfPM9Jq8) is now open! Submissions are due January 20, 2027" %}
 
 #### Keynote speaker
 
