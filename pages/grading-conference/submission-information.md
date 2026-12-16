@@ -49,7 +49,7 @@ Please read the below details carefully, different submission types require diff
 ### Help With Submissions
 If you have questions, reach out to us at [info@thegradingconference.com](mailto:info@thegradingconference.com).  You may wish to review abstracts from our [previous conferences](/past-conferences/) to guide you.
 
-Conference organizers will hold drop-in Q&A sessions during the week of January 18 (exact days/times TBD) to answer any questions about these guidelines or the submission process.
+Conference organizers will hold drop-in Q&A sessions during the week on January 18 and January 21 at 12 PM Eastern (9 AM Pacific) to answer any questions about these guidelines or the submission process.
 
 
 ### Submission Guidelines
